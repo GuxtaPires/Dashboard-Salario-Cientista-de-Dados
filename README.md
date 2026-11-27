@@ -1,68 +1,105 @@
-# :brazil: Dashboard de Salários - Área de Dados || Data Salaries Dashboard 🇺🇸
+# 📊 Dashboard de Salários — Área de Dados | Python & Streamlit
 
-![Licença || License](https://img.shields.io/github/license/GuxtaPires/Dashboard-Salario-Cientista-de-Dados) ![Versão || Version](https://img.shields.io/github/v/release/GuxtaPires/Dashboard-Salario-Cientista-de-Dados) ![Linguagem Principal || Top Language](https://img.shields.io/github/languages/top/GuxtaPires/Dashboard-Salario-Cientista-de-Dados)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Data%20Analytics-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Plotly-Visualização-3F4F75?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Projeto-Portfólio-blue?style=for-the-badge" />
+</p>
 
-## 📋 🇧🇷 Descrição || Description 🇺🇸
+## 📌 Sobre o projeto
 
-Este projeto é um dashboard interativo desenvolvido em Python com Streamlit, permitindo a análise de salários na área de dados. Explore tendências salariais, cargos, tipos de contrato e outras informações relevantes do mercado de dados de forma visual e dinâmica.
-🌐 Veja o Dashboard online: [Acessar Dashboard](https://dashboard-salario-cientista-de-dados.streamlit.app/)
+O **Dashboard de Salários — Área de Dados** é uma aplicação web interativa desenvolvida em Python com Streamlit para análise exploratória da remuneração no mercado de dados.
 
-This project is an interactive dashboard built with Python and Streamlit, allowing the analysis of data-related salaries. Explore salary trends, roles, contract types, and other relevant market information in a visual and dynamic way.
-🌐 View the Dashboard online: [Open Dashboard](https://dashboard-salario-cientista-de-dados.streamlit.app/)
+A ferramenta permite investigar tendências salariais, comparar diferentes cargos e níveis de senioridade, avaliar formatos de contratação e visualizar a distribuição geográfica dos salários de forma dinâmica e intuitiva.
 
-## 🚀 🇧🇷 Funcionalidades || Features 🇺🇸
+🌐 **Acesse a aplicação online:** [Visualizar Dashboard no Streamlit](https://dashboard-salario-cientista-de-dados.streamlit.app/)
 
-- **Filtros Interativos**: Filtre por ano, senioridade, tipo de contrato e tamanho da empresa.  
-  **Interactive Filters**: Filter by year, seniority, contract type, and company size.
-- **Indicadores Gerais**: Salário médio, máximo, cargo mais comum e total de registros.  
-  **General Indicators**: Average salary, maximum salary, most common role, and total records.
-- **Gráficos Dinâmicos**: Top cargos por salário, distribuição salarial, proporção de trabalho remoto e mapa de salários por país.  
-  **Dynamic Charts**: Top roles by salary, salary distribution, remote work proportion, and salary map by country.
-- **Tabela Detalhada**: Visualização dos dados filtrados em tabela.  
-  **Detailed Table**: View filtered data in a table.
+---
 
-## 🛠️ 🇧🇷 Tecnologias Utilizadas || Technologies Used 🇺🇸
+## 🎯 Objetivos
 
-- **Linguagem** || **Language**: Python
-- **Framework**: Streamlit
-- **Visualização**: Plotly Express, Pandas
+- Aplicar conceitos de análise e visualização de dados utilizando Python e Pandas.
+- Construir uma interface web interativa com Streamlit para exploração dinâmica de indicadores.
+- Criar gráficos interativos com Plotly Express para facilitar a leitura de padrões salariais e distribuição geográfica.
+- Disponibilizar filtros segmentados para análise personalizada por perfil profissional e porte de empresa.
 
-## 🔧 🇧🇷 Como Usar || How to Use 🇺🇸
+---
 
-### 🇧🇷 Instalação || Installation 🇺🇸
+## 🛠️ Tecnologias e ferramentas
 
-1. Clone o repositório || Clone the repository:
-    ```bash
-    git clone https://github.com/SeuUsuario/imersao-dados-alura
-    ```
-2. Navegue até o diretório do projeto || Navigate to the project directory:
-    ```bash
-    cd Imersão-Dados_Alura
-    ```
-3. Instale as dependências || Install dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
-    > Caso não exista o arquivo `requirements.txt`, instale manualmente:  
-    > If `requirements.txt` does not exist, install manually:  
-    > `pip install streamlit pandas plotly`
-4. Execute o aplicativo Streamlit || Run the Streamlit app:
-    ```bash
-    streamlit run app.py
-    ```
+| Tecnologia | Aplicação |
+| :--- | :--- |
+| **Python** | Linguagem principal para processamento e lógica da aplicação. |
+| **Streamlit** | Framework utilizado para construção e deploy da interface web interativa. |
+| **Pandas** | Manipulação, filtragem e agregação da base de dados salariais. |
+| **Plotly Express** | Criação de gráficos dinâmicos, histogramas, proporções e mapa coroplético. |
 
-## 📦 🇧🇷 Estrutura do Projeto || Project Structure 🇺🇸
+---
 
-```plaintext
-Imersão-Dados_Alura/
-├── app.py
-├── README.md
+## 📊 Estrutura da solução
+
+A aplicação organiza a análise em quatro blocos principais:
+
+### 1. Filtros Interativos (Barra Lateral)
+Segmentação dinâmica dos dados por **ano**, **nível de senioridade**, **tipo de contrato** e **porte da empresa**.
+
+### 2. Indicadores Gerais (KPIs)
+Cartões de resumo exibindo o **salário médio**, **salário máximo**, **cargo mais frequente** e o **total de registros** filtrados.
+
+### 3. Gráficos Dinâmicos
+- **Top Cargos por Salário:** ranking comparativo das remunerações médias por função.
+- **Distribuição Salarial:** análise da concentração e dispersão das faixas salariais.
+- **Modelo de Trabalho:** proporção entre regimes presencial, híbrido e remoto.
+- **Mapa Global de Salários:** distribuição geográfica da remuneração por país.
+
+### 4. Tabela Detalhada
+Exibição tabular completa dos registros filtrados para consulta granular.
+
+```text
+Dashboard-Salario-Cientista-de-Dados/
+├── app.py              # Código principal da aplicação Streamlit
+├── requirements.txt    # Dependências do projeto (opcional)
+└── README.md           # Documentação do repositório
 ```
 
-## 📧 🇧🇷 Contato || Contact 🇺🇸
+---
 
-Criado por Gustavo - Sinta-se à vontade para entrar em contato!  
-Created by Gustavo - Feel free to get in touch!
+## 🔄 Processo de desenvolvimento e execução
 
-- [Linkedin](https://www.linkedin.com/in/gustavodasilvapires/)
-- [Email](Gsdpires@gmail.com)
+### Execução Local
+
+1. **Clonar o repositório:**
+   ```bash
+   git clone [https://github.com/GuxtaPires/Dashboard-Salario-Cientista-de-Dados.git](https://github.com/GuxtaPires/Dashboard-Salario-Cientista-de-Dados.git)
+   ```
+2. **Acessar o diretório do projeto:**
+   ```bash
+   cd Dashboard-Salario-Cientista-de-Dados
+   ```
+3. **Instalar as dependências:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+   *(Caso não utilize o `requirements.txt`, instale diretamente via `pip install streamlit pandas plotly`)*
+4. **Executar a aplicação:**
+   ```bash
+   streamlit run app.py
+   ```
+
+---
+
+## 📌 Status do projeto
+
+<code>🟢 Projeto concluído e publicado</code>
+
+Dashboard finalizado e implantado no **Streamlit Community Cloud**, desenvolvido originalmente durante a Imersão Dados da Alura e estruturado para portfólio.
+
+---
+
+## 👨‍💻 Autor
+
+**Gustavo da Silva Pires**  
+[LinkedIn](https://www.linkedin.com/in/gustavodasilvapires/) | [GitHub](https://github.com/GuxtaPires)
+
+Projeto desenvolvido para portfólio com foco em **Data Analytics, Python e Visualização de Dados**.
